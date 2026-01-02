@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Maintainer>
+    <Icon>https://raw.githubusercontent.com/Yundera/mesh-router/main/unraid/images/yundera-logo.png</Icon>
+    <Profile>
+        Yundera Team develops open-source infrastructure for self-hosted applications. We maintain the CasaOS AppStore with 150+ containerized applications and provide the NSL Router (nsl.sh) - a free domain service that gives users HTTPS subdomains without port forwarding or complex networking. Our mission is to make self-hosting accessible to everyone through Docker-based solutions, clean domain routing, and privacy-focused infrastructure secured by WireGuard VPN.
+    </Profile>
+    <WebURL>https://yundera.com</WebURL>
+    <DonateLink>https://github.com/sponsors/Yundera</DonateLink>
+    <DonateText>Support Yundera Open Source Development</DonateText>
+    <Forum>https://discord.gg/QJyuNDXuFa</Forum>
+</Maintainer>
